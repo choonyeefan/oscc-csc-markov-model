@@ -1,0 +1,7 @@
+numpy
+pandas
+pillow
+pypdfium2
+openpyxl
+reportlab
+matplotlib
