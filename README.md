@@ -66,7 +66,9 @@ correction and the mutation-rate family.
 ## Related
 
 - Code and extracted data together: https://github.com/choonyeefan/oscc-csc-reconciliation
-- Archival deposit (Mendeley Data): https://doi.org/10.17632/bfckyn6b4f.1
+- Archival deposit of the data and code (Mendeley Data): Wong, G.R., Choon, Y.F., Choon, Y.W., 2026.
+  Extracted values, digitisation records and Markov model for a re-analysis of cancer stem cell
+  fractions in oral squamous cell carcinoma. Mendeley Data, v1. https://doi.org/10.17632/bfckyn6b4f.1
 
 ## Licence
 
